@@ -12,10 +12,10 @@
 
 ## 🙋 Men haqimda
 
-- 🧑‍💻 Biznes uchun to'liq tizimlar yarataman: kafe va do'konlar uchun ERP/POS, o'quv markazlari uchun CRM, ta'lim platformalari, Telegram botlar.
-- 🔭 Hozir **Sommet** ustida ishlayapman: kafe, restoran va do'konlar uchun kassa, ombor, xodimlar va AI kamera analitikasi bitta tizimda.
-- 🤖 Tizimlarga sun'iy intellekt qo'shaman: Claude, Gemini va OpenAI asosidagi o'zbekcha yordamchilar.
-- 📱 SMS xabarnomalar (Eskiz, TextUP va SIM karta orqali Android ilova), Telegram Mini App va telefonga o'rnatiladigan PWA ilovalar.
+- 🧑‍💻 Biznes uchun to'liq tizimlar yarataman: Kafe va do'konlar uchun ERP, POS, HRM, AI Kamera analitika, o'quv markazlari uchun CRM, ta'lim platformalari, Telegram botlar.
+- 🔭 Hozirda milionlab daromadga chiqqanman: 2ta ish joyi va chap ishlar bilan shug'ullanaman.
+- 🤖 Tizimlarga sun'iy intellekt qo'shaman: Claude va OpenAI asosidagi o'zbekcha yordamchilar.
+- 📱 SMS xabarnomalar, Telegram Mini App va telefonga o'rnatiladigan PWA ilovalar.
 - 💬 **Next.js**, **Node.js**, **Django** va **Telegram botlar** bo'yicha bemalol so'rang.
 
 ## 🛠️ Texnologiyalar
