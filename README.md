@@ -12,10 +12,10 @@
 
 ## 🙋 Men haqimda
 
-- 🧑‍💻 Biznes uchun to'liq tizimlar yarataman: Kafe va do'konlar uchun ERP, POS, HRM, AI Kamera analitika, o'quv markazlari uchun CRM, ta'lim platformalari, Telegram botlar.
-- 🔭 Hozirda milionlab daromadga chiqqanman: 2ta ish joyi va chap ishlar bilan shug'ullanaman.
-- 🤖 Tizimlarga sun'iy intellekt qo'shaman: Claude va OpenAI asosidagi o'zbekcha yordamchilar.
-- 📱 SMS xabarnomalar, Telegram Mini App va telefonga o'rnatiladigan PWA ilovalar.
+- 🧑‍💻 Biznes uchun to'liq tizimlar yarataman: kafe va do'konlar uchun ERP/POS, o'quv markazlari uchun CRM, ta'lim platformalari, Telegram botlar.
+- 🔭 Hozir **Sommet** ustida ishlayapman: kafe, restoran va do'konlar uchun kassa, ombor, xodimlar va AI kamera analitikasi bitta tizimda.
+- 🤖 Tizimlarga sun'iy intellekt qo'shaman: Claude, Gemini va OpenAI asosidagi o'zbekcha yordamchilar.
+- 📱 SMS xabarnomalar (Eskiz, TextUP va SIM karta orqali Android ilova), Telegram Mini App va telefonga o'rnatiladigan PWA ilovalar.
 - 💬 **Next.js**, **Node.js**, **Django** va **Telegram botlar** bo'yicha bemalol so'rang.
 
 ## 🛠️ Texnologiyalar
@@ -45,7 +45,7 @@
 | **Zyvora CRM** 🔒 | O'quv markazlari uchun CRM: bitta tizimda bir nechta markaz, davomatga bog'langan to'lov hisobi, o'qituvchi oyligi, oylik hisobot va Excel eksport, ota-onalarga SMS, Telegram bot orqali boshqaruv, o'zbekcha AI yordamchi, telefonga o'rnatiladigan PWA. | Next.js · TypeScript · MongoDB · Gemini / Claude / OpenAI · Eskiz va TextUP SMS |
 | **SMS yuborgich** 🔒 | SIM karta orqali reklama SMS yuboradigan Android ilova. Ilovani faollashtirish serveri va admin Telegram boti bilan ishlaydi. | Node.js · Android · Telegram bot |
 | **Silk Road Travel** 🔒 | Turizm firmasi uchun sayt: turlar, admin panel va Telegram bot. | React · Vite · Tailwind · MongoDB · grammY · Vercel |
-| **Iffora Dizayn** 🔒 | Bojxona deklaratsiyachisi uchun reklama sayti, Google va Yandex qidiruviga moslangan. | HTML · CSS · JavaScript |
+| **Iffora Dizayn** 🔒 | To'y va marosimlar uchun tabrik jamoasining veb-sayti. | HTML · CSS · JavaScript |
 
 ### 🎓 Ta'lim platformalari
 
