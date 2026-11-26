@@ -6,10 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=BB9AF7&center=true&vCenter=true&width=640&lines=Full+Stack+dasturchi;Kafe+va+do%27konlar+uchun+ERP+%2F+POS;O%27quv+markazlari+uchun+CRM;Telegram+botlar+va+AI+yordamchilar" alt="Yozilayotgan matn" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nafosatinnatova-sudo&label=Profil%20ko%27rishlari&color=bb9af7&style=flat-square" alt="Profil ko'rishlari" />
-</p>
-
 ## 🙋 Men haqimda
 
 - 🧑‍💻 Biznes uchun to'liq tizimlar yarataman: kafe va do'konlar uchun ERP/POS, o'quv markazlari uchun CRM, ta'lim platformalari, Telegram botlar.
