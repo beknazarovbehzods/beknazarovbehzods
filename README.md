@@ -48,9 +48,9 @@
 | Loyiha | Nima qiladi | Texnologiyalar |
 |---|---|---|
 | **NewSkills** 🔒 | Onlayn ta'lim platformasi. | Django · MongoDB |
-| [**O'quv Markazlar Platformasi**](https://github.com/nafosatinnatova-sudo/oquv-markaz) | O'quv markazlarini bitta saytga jamlaydi: video darslar va himoyalangan PDF qo'llanmalar, to'lov chekini tasdiqlash, Telegram xabarnomalari. | Django 6 · MongoDB · Telegram bot |
-| [**Smart Study Planner**](https://github.com/nafosatinnatova-sudo/yoshlar) | Imtihon mavzularini kunlarga teng taqsimlaydi va bajarilgan foizni hisoblaydi. O'qituvchi o'quvchilar rejasini kuzatadi. | React · TypeScript · Tailwind · Node.js · Express · MongoDB |
-| [**OnlyClass LMS**](https://github.com/nafosatinnatova-sudo/OnlyClass-LMS-so-ngi) | Ta'lim platformasi: ro'yxatdan o'tish, kirish, shaxsiy kabinet, JWT bilan himoyalangan kirish. | JavaScript · Node.js · Express · MongoDB · Docker |
+| [**O'quv Markazlar Platformasi**](https://github.com/beknazarovbehzods/oquv-markaz) | O'quv markazlarini bitta saytga jamlaydi: video darslar va himoyalangan PDF qo'llanmalar, to'lov chekini tasdiqlash, Telegram xabarnomalari. | Django 6 · MongoDB · Telegram bot |
+| [**Smart Study Planner**](https://github.com/beknazarovbehzods/yoshlar) | Imtihon mavzularini kunlarga teng taqsimlaydi va bajarilgan foizni hisoblaydi. O'qituvchi o'quvchilar rejasini kuzatadi. | React · TypeScript · Tailwind · Node.js · Express · MongoDB |
+| [**OnlyClass LMS**](https://github.com/beknazarovbehzods/OnlyClass-LMS-so-ngi) | Ta'lim platformasi: ro'yxatdan o'tish, kirish, shaxsiy kabinet, JWT bilan himoyalangan kirish. | JavaScript · Node.js · Express · MongoDB · Docker |
 | **EduHub LMS** 🔒 | O'quv markazi boshqaruv tizimi (ishlab chiqilmoqda). | JavaScript · Express · Prisma |
 
 ### 🤖 Botlar va o'yinlar
